@@ -1,0 +1,19 @@
+[project]
+name = "aoc2026"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Marcel", email = "me@marcels-sigl.dev" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "argparse>=1.4.0",
+]
+
+[project.scripts]
+aoc2026 = "aoc2026.main:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
